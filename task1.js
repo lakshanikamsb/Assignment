@@ -1,5 +1,5 @@
-const func = () => {
+const sub = () => {
     const a = 5;
     const b = 10;
-    return a + b;
+    return a - b;
 }      
